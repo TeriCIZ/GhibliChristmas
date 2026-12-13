@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-13 -17 96 96">
+  <!-- badge -->
+  <circle cx="35" cy="31" r="46" fill="#fffdf8" stroke="#e0b03a" stroke-width="3.5"/>
+  <g transform="translate(3.5 6) scale(.9)">
+    <!-- globe (left half) -->
+    <g fill="none" stroke="#10288a" stroke-width="3.6" stroke-linecap="round">
+      <path d="M36 1 A34 34 0 0 0 36 69"/>
+      <path d="M36 1 V69"/>
+      <path d="M36 1 C20 12 20 58 36 69"/>
+      <path d="M36 1 C8 14 8 56 36 69"/>
+      <path d="M8 16 Q22 21 36 19"/>
+      <path d="M2.5 35 H36"/>
+      <path d="M8 54 Q22 49 36 51"/>
+    </g>
+    <!-- red G -->
+    <path d="M43 1 H62 V19 Z" fill="#e02a19"/>
+    <path d="M42 36 H70 A34 34 0 0 1 42 68.6 Z" fill="#e02a19"/>
+    <!-- holly sprig on the G -->
+    <path d="M60 66 C54 58 46 60 44 56 C50 57 52 52 58 56 C58 52 63 50 64 56 Z" fill="#1f7a52"/>
+    <path d="M60 66 C64 57 72 57 74 53 C68 55 67 50 62 54 C61 50 56 50 57 56 Z" fill="#17603f"/>
+    <circle cx="58" cy="63" r="3.4" fill="#b81f12" stroke="#fffdf8" stroke-width="1.2"/>
+    <circle cx="63.5" cy="63.5" r="3.4" fill="#b81f12" stroke="#fffdf8" stroke-width="1.2"/>
+    <circle cx="60.5" cy="67.5" r="3.4" fill="#e02a19" stroke="#fffdf8" stroke-width="1.2"/>
+    <!-- Santa hat on the globe -->
+    <g transform="translate(4 4) rotate(-22 20 6) scale(.72) translate(4 0)">
+      <path d="M8 6 C10 -10 22 -22 38 -20 C30 -16 34 -6 44 6 Z" fill="#e02a19"/>
+      <path d="M38 -20 C30 -16 34 -6 44 6 L36 6 C30 -4 30 -14 38 -20 Z" fill="#b81f12"/>
+      <rect x="5" y="2" width="42" height="10" rx="5" fill="#ffffff" stroke="#d9dde8" stroke-width="1"/>
+      <circle cx="40" cy="-21" r="6" fill="#ffffff" stroke="#d9dde8" stroke-width="1"/>
+    </g>
+  </g>
+</svg>
